@@ -1,4 +1,4 @@
- // One Pound, One Perfect Banana Cake — make.fun entry.
+// One Pound, One Perfect Banana Cake — make.fun entry.
 // Writes the recipe text to /output/entry.txt (UTF-8, no trailing newline).
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -6,18 +6,29 @@ const OUTPUT_DIR = "/output";
 const OUTPUT_FILE = `${OUTPUT_DIR}/entry.txt`;
 
 const RECIPE_LINES: string[] = [
-  "Every step has a sign.",
-  "1 lb (454g) each: plain flour, soft butter, caster sugar, eggs (8 large), very ripe bananas (peeled); 2 tsp (10g) baking powder; 1 tsp (5g) salt.",
-  "Oven 325°F (160°C); two lined 9x5in (23x13cm) loaf tins.",
-  "1. Beat butter and sugar 5 min. Sign: pale, fluffy, no grit between fingers.",
-  "2. Add eggs one at a time, 30 sec each. Sign: glossy, not curdled.",
-  "3. Stir in mashed bananas. Sign: small lumps remain.",
-  "4. Fold in flour, powder, salt. Sign: no white streaks.",
-  "5. Bake 60-70 min. Signs: golden dome, edges shrinking from the tin, top springs back, skewer clean.",
-  "6. Cool 15 min in tins; turn out.",
-  "Sign of success: plush butter-yellow crumb, sticky caramel crust, banana as rich as toffee.",
-  "Variations: 5 oz (140g) walnuts and 1 tsp cinnamon; or a tahini swirl (3 tbsp) with sesame on top.",
-  "Tips: Moist - out at a few damp crumbs; dry skewer = overbaked. Even rise - curdled batter rises unevenly; add 1 tbsp flour. Flavour - skins more black than yellow: starch has become sugar.",
+  "步步有信号·一磅香蕉磅蛋糕（2 条，约 20 片）",
+  "",
+  "材料：中筋面粉、无盐黄油、细砂糖、鸡蛋（去壳，约 9 个）、熟透香蕉（去皮，约 5 根）各 1 磅（454 克）；泡打粉 10 克、盐 5 克。",
+  "",
+  "做法：",
+  "1. 黄油、鸡蛋提前 1 小时回温到 20°C。烤箱 165°C（325°F），烤架中下层。两个 23×13 厘米长条模铺纸。",
+  "2. 黄油加糖，中速打 5 分钟。信号：由黄转奶白，指间几乎捻不到糖粒。",
+  "3. 蛋液分 9 次加，每次打 30 秒。信号：光滑发亮像蛋黄酱。",
+  "4. 香蕉用叉子压泥，拌入。信号：留有黄豆大的小块。",
+  "5. 面粉、泡打粉、盐过筛，分 3 次翻拌。信号：最后一丝白粉消失就停。",
+  "6. 每模 1.1 千克，抹平，中间划一刀。烤 60–70 分钟，前 40 分钟不开门，上色过深就盖锡纸。信号：裂口金棕不再湿亮，手按回弹，竹签带两三粒湿屑，中心 96°C。",
+  "7. 留模 15 分钟，提出，晾 1 小时再切。",
+  "",
+  "依次尝到：开炉门，先扑来焦糖和热黄油的香气，后面跟着熟香蕉的酒香。切下去，外皮薄脆，带一点太妃糖的微苦；里面金黄细密，入口先是奶香化开，接着蜂蜜般的香蕉甜涌上来，咬到小块果肉像果酱；收尾一丝咸，把甜味收干净。隔天外皮回软像软太妃，香蕉味更浓。",
+  "",
+  "两种变化：",
+  "① 红糖桂圆核桃：核桃 100 克 160°C 烤 8 分钟，放凉切碎；桂圆干 80 克加热水 40 克泡 10 分钟，连水切碎。第 2 步的糖改成细砂糖 300 克加红糖 154 克，照样打 5 分钟；第 5 步末拌入核桃、桂圆，翻 5 下。多烤 5 分钟。",
+  "② 黑芝麻大理石：第 5 步后舀出 550 克面糊，加黑芝麻酱 50 克、热水 10 克，拌 10 下。每模按原味、芝麻、原味各一层舀入，筷子插到底划 3 个“之”字，只划一遍。烘烤时间不变，切面黑金相间。",
+  "",
+  "三个不失败要点：",
+  "① 湿润：竹签带湿屑就出炉，余温会让中心再升几度。烤干了，趁热刷糖水（糖、水各 40 克煮开），糖浆渗进组织补回水分。",
+  "② 均匀膨胀：面糊出现豆花状颗粒是油水分离，从称好的面粉里舀 1 大匙拌入，淀粉吸住游离的水就恢复光滑。那一刀让蛋糕沿线整齐开裂，不歪头。",
+  "③ 香蕉味：用皮上布满黑斑、一捏就软的香蕉，淀粉已转成糖。偏黄就整根冷冻一夜再解冻，细胞破裂出汁，连汁用。",
 ];
 
 const RECIPE: string = RECIPE_LINES.join("\n");
